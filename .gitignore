@@ -1,0 +1,4 @@
+webmcp-claude-bridge
+*.exe
+.DS_Store
+.env.json
