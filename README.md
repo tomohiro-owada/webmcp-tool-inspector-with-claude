@@ -1,6 +1,8 @@
-# WebMCP Claude Bridge
+# WebMCP Claude Bridge (PoC / 検証用)
 
-[WebMCP](https://github.com/nicolo-ribaudo/webmcp) で公開されたブラウザ上のツールを、ローカルの [Claude Code](https://claude.ai/code) (`claude -p`) 経由で操作するブリッジです。
+> **注意**: これは WebMCP + Claude Code 連携の技術検証（Proof of Concept）プロジェクトです。本番利用を想定したものではありません。
+
+[WebMCP](https://github.com/nicolo-ribaudo/webmcp) で公開されたブラウザ上のツールを、ローカルの [Claude Code](https://claude.ai/code) (`claude -p`) 経由で自然言語で操作する検証用ブリッジです。
 
 ## 構成
 
